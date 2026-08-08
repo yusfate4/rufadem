@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/Rufadem_favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#004080" />
+    <title>RUFADEM® Communications — Build Your Dream</title>
+    <meta name="description" content="RUFADEM Communications — Nigeria's insight-led brand strategy, advertising, digital marketing and PR agency. One Table. One Team. One Bottom Line." />
+    <meta property="og:title" content="RUFADEM® Communications" />
+    <meta property="og:description" content="Nigeria's full-service communications agency. Strategy. Branding. Digital. PR." />
+    <meta property="og:image" content="/assets/Rufadem_Logo.png" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      /* WhatsApp pulse animation (global — cannot be in component) */
+      @keyframes waPulse {
+        0%   { transform: scale(1); opacity: 0.6; }
+        70%  { transform: scale(1.4); opacity: 0; }
+        100% { transform: scale(1.4); opacity: 0; }
+      }
+      /* Mobile CTA bar */
+      @media (max-width: 640px) {
+        .mobile-cta-bar { display: flex !important; }
+        body { padding-bottom: 54px; }
+      }
+      /* Hero stats hidden on small screens */
+      @media (max-width: 768px) {
+        .hero-stats { display: none !important; }
+        .scroll-ind { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- ── CHATWAY WIDGET ──
+         1. Sign up at https://chatway.app (free plan available)
+         2. Create a widget and get your unique Widget ID
+         3. Replace YOUR_CHATWAY_WIDGET_ID below with your actual ID
+         4. Uncomment the script block
+    -->
+    <!--
+    <script>
+      (function(d, w, c) {
+        w.ChatwayObject = c;
+        w[c] = w[c] || function() { (w[c].q = w[c].q || []).push(arguments) };
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://cdn.chatway.app/widget.js?id=YOUR_CHATWAY_WIDGET_ID';
+        (d.head || d.body).appendChild(s);
+      })(document, window, 'chatway');
+    </script>
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
