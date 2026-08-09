@@ -59,7 +59,7 @@ export default function Services() {
         <div className="cta-band__inner">
           <ScrollReveal variant="up"><h2>LET'S <em>GET</em><br/>TO WORK.</h2></ScrollReveal>
           <ScrollReveal variant="up" delay={0.1}><p>Tell us about your project and we'll get back to you within 24 hours.</p></ScrollReveal>
-          <ScrollReveal variant="up" delay={0.2}><div className="cta-band__btns"><MagneticButton><Link to="/book" className="btn btn--white">Start a Project →</Link></MagneticButton></div></ScrollReveal>
+          <ScrollReveal variant="up" delay={0.2}><div className="cta-band__btns" style={{justifyContent:'center'}}><MagneticButton><Link to="/book" className="btn btn--white">Start a Project →</Link></MagneticButton></div></ScrollReveal>
         </div>
       </section>
     </>

@@ -10,8 +10,15 @@ export default function Contact() {
   const { send, status } = useEmailJS('template_contact')
   const set = k => e => setForm(f => ({ ...f, [k]: e.target.value }))
 
+  const [formStart] = useState(Date.now())
+
   const handleSubmit = async e => {
     e.preventDefault()
+    // Bot detection: reject if submitted in < 3 seconds
+    if (Date.now() - formStart < 3000) return
+    // Honeypot: reject if hidden field was filled
+    const hp = e.target.querySelector('[name="website"]')
+    if (hp && hp.value) return
     await send({ ...form, fullName: form.name })
   }
 
@@ -28,7 +35,7 @@ export default function Contact() {
 
       <section style={{padding:'80px 0',background:'#fff'}}>
         <div className="container">
-          <div style={{display:'grid',gridTemplateColumns:'1fr 1.6fr',gap:72,alignItems:'start'}} className="contact-layout">
+          <div className="rfd-contact-grid">
             {/* Contact info */}
             <div>
               <ScrollReveal variant="up">

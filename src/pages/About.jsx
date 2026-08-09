@@ -38,7 +38,7 @@ export default function About() {
       {/* ── Story ── */}
       <section style={{padding:'100px 0',background:'#fff'}}>
         <div className="container">
-          <div className="about-story-grid">
+          <div className="rfd-story-grid">
             <div style={{position:'sticky',top:100}}>
               <ScrollReveal variant="up">
                 <div style={{fontSize:'0.62rem',fontWeight:700,letterSpacing:'3px',textTransform:'uppercase',color:'#004080',marginBottom:14}}>Who We Are</div>
@@ -76,7 +76,7 @@ export default function About() {
           <ScrollReveal variant="up"><span className="eyebrow" style={{marginBottom:14,display:'flex'}}>One Table</span></ScrollReveal>
           <ScrollReveal variant="up" delay={0.08}><h2 className="section-h2" style={{marginBottom:8}}>THE <em>PEOPLE</em><br/>BEHIND THE WORK.</h2></ScrollReveal>
           <ScrollReveal variant="up" delay={0.15}><p className="section-sub" style={{marginBottom:48}}>A collective of experts, ready to redefine what's possible.</p></ScrollReveal>
-          <StaggerContainer stagger={0.1} className="team-grid">
+          <StaggerContainer stagger={0.1} className="rfd-team-grid">
             {TEAM.map(m => (
               <StaggerItem key={m.id} variant="scale">
                 <motion.div style={{background:'#fff',overflow:'hidden'}}
@@ -106,7 +106,7 @@ export default function About() {
         <div className="container">
           <ScrollReveal variant="up"><span className="eyebrow" style={{marginBottom:14,display:'flex'}}>Our Pillars</span></ScrollReveal>
           <ScrollReveal variant="up" delay={0.08}><h2 className="section-h2" style={{marginBottom:48}}>WHAT DRIVES<br/><em>EVERYTHING</em> WE DO.</h2></ScrollReveal>
-          <StaggerContainer stagger={0.08} className="values-grid">
+          <StaggerContainer stagger={0.08} className="rfd-values-grid">
             {VALUES.map(v => (
               <StaggerItem key={v.n} variant="up">
                 <motion.div style={{background:'#fff',padding:'clamp(24px,4vw,36px) clamp(20px,3vw,28px)',borderTop:'3px solid transparent',height:'100%'}}

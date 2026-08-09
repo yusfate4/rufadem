@@ -199,6 +199,13 @@ function TypingIndicator() {
 // ── Main Chat Widget ──
 export default function AIChat() {
   const [open, setOpen]       = useState(false)
+
+  // Listen for mobile bar "REMI AI" button
+  useEffect(() => {
+    const fn = () => setOpen(true)
+    window.addEventListener('rfd-open-chat', fn)
+    return () => window.removeEventListener('rfd-open-chat', fn)
+  }, [])
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
@@ -348,6 +355,7 @@ export default function AIChat() {
 
       {/* Chat toggle button */}
       <motion.button
+        className="rfd-chat-toggle"
         onClick={() => setOpen(v => !v)}
         style={{
           position: 'fixed', bottom: 24, left: 24, zIndex: 800,

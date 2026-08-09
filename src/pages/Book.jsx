@@ -34,9 +34,9 @@ export default function Book() {
             </div>
           </ScrollReveal>
 
-          <div className="booking-grid">
+          <div className="rfd-booking-grid">
             {/* Info panel */}
-            <div style={{position:'sticky',top:100}} className="booking-sticky">
+            <div className="rfd-booking-sticky">
               <ScrollReveal variant="up">
                 <h2 style={{fontFamily:"'Barlow Condensed',sans-serif",fontSize:'clamp(1.6rem,3.5vw,2rem)',fontWeight:800,color:'#0a0a0a',textTransform:'uppercase',lineHeight:1,marginBottom:16}}>
                   YOUR FIRST MEETING<br/>WITH <span style={{color:'#004080'}}>RUFADEM.</span>
@@ -66,7 +66,7 @@ export default function Book() {
 
                 {/* 01 Details */}
                 <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#004080',margin:'0 0 12px',paddingBottom:6,borderBottom:'1px solid #e0e6ed'}}>01 — Your Details</div>
-                <div className="form-row-2" style={{marginBottom:16}}>
+                <div className="rfd-form-2" style={{marginBottom:16}}>
                   {[['Full Name *','text','Your full name'],['Company / Brand','text','Your brand']].map(([l,t,p]) => (
                     <label key={l} style={{display:'flex',flexDirection:'column',gap:6}}>
                       <span style={{fontSize:'0.62rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#0a0a0a'}}>{l}</span>
@@ -74,7 +74,7 @@ export default function Book() {
                     </label>
                   ))}
                 </div>
-                <div className="form-row-2" style={{marginBottom:20}}>
+                <div className="rfd-form-2" style={{marginBottom:20}}>
                   {[['Email *','email','your@email.com'],['Phone *','tel','+234 000 000 0000']].map(([l,t,p]) => (
                     <label key={l} style={{display:'flex',flexDirection:'column',gap:6}}>
                       <span style={{fontSize:'0.62rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#0a0a0a'}}>{l}</span>
@@ -100,7 +100,7 @@ export default function Book() {
 
                 {/* 03 Schedule */}
                 <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#004080',margin:'0 0 12px',paddingBottom:6,borderBottom:'1px solid #e0e6ed'}}>03 — Preferred Schedule</div>
-                <div className="form-row-2" style={{marginBottom:16}}>
+                <div className="rfd-form-2" style={{marginBottom:16}}>
                   <label style={{display:'flex',flexDirection:'column',gap:6}}>
                     <span style={{fontSize:'0.62rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#0a0a0a'}}>Preferred Date *</span>
                     <input type="date" min={today} required/>
@@ -110,7 +110,7 @@ export default function Book() {
                     <select required><option value="">Select time</option>{TIMES.map(t=><option key={t}>{t}</option>)}</select>
                   </label>
                 </div>
-                <div className="form-row-2" style={{marginBottom:20}}>
+                <div className="rfd-form-2" style={{marginBottom:20}}>
                   <label style={{display:'flex',flexDirection:'column',gap:6}}>
                     <span style={{fontSize:'0.62rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'#0a0a0a'}}>Meeting Format *</span>
                     <select required>
