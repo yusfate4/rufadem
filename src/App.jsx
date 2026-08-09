@@ -7,6 +7,7 @@ import Layout from './components/layout/Layout'
 import Cursor from './components/ui/Cursor'
 import Preloader from './components/ui/Preloader'
 import FloatingActions from './components/ui/FloatingActions'
+import AIChat from './components/ui/AIChat'
 
 import Home from './pages/Home'
 import About from './pages/About'
@@ -18,7 +19,11 @@ import Book from './pages/Book'
 
 function SmoothScroll() {
   useEffect(() => {
-    const lenis = new Lenis({ duration: 1.2, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true })
+    const lenis = new Lenis({
+      duration: 1.2,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+    })
     const raf = (time) => { lenis.raf(time); requestAnimationFrame(raf) }
     requestAnimationFrame(raf)
     return () => lenis.destroy()
@@ -37,13 +42,13 @@ function AnimatedRoutes() {
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-        <Route path="/"        element={<Layout><Home/></Layout>} />
-        <Route path="/about"   element={<Layout><About/></Layout>} />
+        <Route path="/"         element={<Layout><Home/></Layout>} />
+        <Route path="/about"    element={<Layout><About/></Layout>} />
         <Route path="/services" element={<Layout><Services/></Layout>} />
-        <Route path="/work"    element={<Layout><Work/></Layout>} />
-        <Route path="/careers" element={<Layout><Careers/></Layout>} />
-        <Route path="/contact" element={<Layout><Contact/></Layout>} />
-        <Route path="/book"    element={<Layout><Book/></Layout>} />
+        <Route path="/work"     element={<Layout><Work/></Layout>} />
+        <Route path="/careers"  element={<Layout><Careers/></Layout>} />
+        <Route path="/contact"  element={<Layout><Contact/></Layout>} />
+        <Route path="/book"     element={<Layout><Book/></Layout>} />
       </Routes>
     </AnimatePresence>
   )
@@ -57,7 +62,8 @@ export default function App() {
       <Cursor />
       <ScrollToTop />
       <AnimatedRoutes />
-      <FloatingActions />
+      <FloatingActions />  {/* WhatsApp + scroll to top — bottom RIGHT */}
+      <AIChat />           {/* REMI AI chat — bottom LEFT */}
     </BrowserRouter>
   )
 }
