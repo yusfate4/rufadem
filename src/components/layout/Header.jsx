@@ -85,15 +85,15 @@ export default function Header() {
               }}
             >
               <motion.span
-                style={{ display:'block', width:24, height:2.5, background:'#0a0a0a', borderRadius:2 }}
+                style={{ display:'block', width:24, height:2.5, background:'#004080', borderRadius:2 }}
                 animate={{ rotate:open?45:0, y:open?7.5:0 }} transition={{ duration:.28 }}
               />
               <motion.span
-                style={{ display:'block', width:24, height:2.5, background:'#0a0a0a', borderRadius:2 }}
+                style={{ display:'block', width:24, height:2.5, background:'#004080', borderRadius:2 }}
                 animate={{ opacity:open?0:1, scaleX:open?0:1 }} transition={{ duration:.28 }}
               />
               <motion.span
-                style={{ display:'block', width:24, height:2.5, background:'#0a0a0a', borderRadius:2 }}
+                style={{ display:'block', width:24, height:2.5, background:'#004080', borderRadius:2 }}
                 animate={{ rotate:open?-45:0, y:open?-7.5:0 }} transition={{ duration:.28 }}
               />
             </button>

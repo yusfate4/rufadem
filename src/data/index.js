@@ -1,16 +1,11 @@
 // ═══════════════════════════════════════════════════
-// RUFADEM — CENTRAL DATA FILE
+// RUFADEM — CENTRAL DATA FILE (Updated with real data)
 // ═══════════════════════════════════════════════════
 
 export const LOGOS = {
   main:    '/assets/Rufadem_Logo.png',
   white:   '/assets/Rufadem_Logo_White.png',
   favicon: '/assets/Rufadem_favicon.png',
-}
-
-export const COLORS = {
-  navy: '#004080', navyDark: '#002F60', navyLight: '#1A5799',
-  navyPale: '#E8F0F8', black: '#0A0A0A', grey: '#606062', white: '#FFFFFF',
 }
 
 const PX = (id, w = 800, h = 600) =>
@@ -27,13 +22,65 @@ export const IMAGES = {
   videoFeatured:  PX('3184306', 900, 600),
 }
 
+// ── REAL TEAM (6 members) ──
 export const TEAM = [
-  { id:1, name:'[CEO Name]', role:'Founder & CEO', bio:'Visionary leader with deep expertise in brand strategy and integrated communications across West Africa.', photo:PX('2379004',600,720), initials:'R' },
-  { id:2, name:'[Creative Director]', role:'Creative Director', bio:'Award-winning creative with a track record of building brands that resonate and campaigns that convert.', photo:PX('3756165',600,720), initials:'C' },
-  { id:3, name:'[Strategy Lead]', role:'Strategy Lead', bio:'Data-driven strategist specialising in market intelligence, brand positioning, and campaign architecture.', photo:PX('2182970',600,720), initials:'S' },
-  { id:4, name:'Yusuf Ishola', role:'Head of IT', bio:"Full-stack developer and digital strategist powering RUFADEM's digital infrastructure and client web solutions.", photo:PX('1043474',600,720), initials:'Y' },
+  {
+    id: 1,
+    name: 'Adeniyi Ismail Rufai',
+    role: 'Founder & CEO',
+    bio: 'Visionary entrepreneur and brand strategist who founded RUFADEM Communications with a bold mandate — to build brands that cannot be compared. With deep expertise in integrated communications and business development, he drives the agency\'s vision across every engagement.',
+    photo: '/assets/team-adeniyi.jpg',
+    initials: 'A',
+    linkedin: '#',
+  },
+  {
+    id: 2,
+    name: 'Wisdom Onimisi Suleiman',
+    role: 'Managing Director',
+    bio: 'A seasoned communications leader with a track record of delivering results-driven campaigns across Nigeria and West Africa. As MD, Wisdom oversees agency operations, client relationships, and strategic delivery — ensuring every project is executed to the highest standard.',
+    photo: '/assets/team-wisdom.jpg',
+    initials: 'W',
+    linkedin: '#',
+  },
+  {
+    id: 3,
+    name: 'Kabir Abiodun Akinola',
+    role: 'Lead Strategy Consultant',
+    bio: 'A data-driven strategist with deep expertise in market intelligence, competitive positioning, and campaign architecture. Kabir is the analytical backbone of every RUFADEM engagement — turning insight into decisive, executable strategy.',
+    photo: PX('3785079', 600, 720),
+    initials: 'K',
+    linkedin: '#',
+  },
+  {
+    id: 4,
+    name: 'Ridwan Olawale Kamorudeen',
+    role: 'Creative Director',
+    bio: 'An award-winning creative whose work has shaped brands, moved audiences, and won markets. Ridwan leads RUFADEM\'s creative practice — from brand identity and visual systems to campaign creative and production — with a commitment to excellence in every pixel.',
+    photo: PX('5384570', 600, 720),
+    initials: 'R',
+    linkedin: '#',
+  },
+  {
+    id: 5,
+    name: 'Yusuf Ishola Dahud',
+    role: 'Head of IT',
+    bio: 'Full-stack developer and digital strategist powering RUFADEM\'s digital infrastructure, client web solutions, and technology partnerships. Yusuf bridges the gap between creative vision and technical execution — ensuring every digital touchpoint works flawlessly.',
+    photo: '/assets/team-yusuf.jpg',
+    initials: 'Y',
+    linkedin: '#',
+  },
+  {
+    id: 6,
+    name: 'Adebayo Lukman Rufai',
+    role: 'Non-Executive Director',
+    bio: 'A respected business leader and governance expert who brings decades of corporate experience to the RUFADEM board. As Non-Executive Director, Adebayo provides strategic oversight and ensures the agency upholds the highest standards of integrity and excellence.',
+    photo: PX('2379004', 600, 720),
+    initials: 'A',
+    linkedin: '#',
+  },
 ]
 
+// ── SERVICES ──
 export const SERVICES = [
   { num:'01', title:'Strategy & Advisory', slug:'strategy', desc:'Insight-led direction that shapes sustainable growth and brand leadership.', detail:'We provide insight-led direction that shapes sustainable growth and brand leadership. Our strategic engagements go beyond surface-level advice — we embed into your business reality and build frameworks that outlast any single campaign.', items:['Market research & competitive intelligence','Brand positioning architecture','Growth strategy & roadmap','Campaign strategy & planning','Audience segmentation','Performance benchmarking'] },
   { num:'02', title:'Branding & Creative Excellence', slug:'branding', desc:'Compelling identities and campaigns that resonate with target audiences.', detail:'We craft compelling brand identities and creative campaigns that resonate with target audiences. From logo to full campaign creative — everything built to communicate, connect, and convert.', items:['Logo & visual identity systems','Brand guidelines & style frameworks','Campaign creative & art direction','Copywriting & brand voice','Packaging & product design','Brand activation assets'] },
@@ -73,9 +120,9 @@ export const PROJECTS = [
 ]
 
 export const VIDEOS = [
-  { title:'RUFADEM — The Full Story', label:'Agency Reel 2025', thumb:PX('3184306',900,600), url:'#' },
+  { title:'RUFADEM — The Full Story', label:'Agency Reel 2026', thumb:PX('3184306',900,600), url:'#' },
   { title:'Brand Activation Lagos', label:'Event Highlights', thumb:PX('2608517',500,300), url:'#' },
-  { title:'Campaign Highlights 2024', label:'Creative Reel', thumb:PX('1181304',500,300), url:'#' },
+  { title:'Campaign Highlights 2025', label:'Creative Reel', thumb:PX('1181304',500,300), url:'#' },
   { title:'Press Conference Coverage', label:'PR Reel', thumb:PX('3182812',500,300), url:'#' },
   { title:'Product Launch Spot', label:'TV Commercial', thumb:PX('3184465',500,300), url:'#' },
 ]
@@ -85,11 +132,14 @@ export const TESTIMONIALS = [
   { quote:"What sets RUFADEM apart is the depth of thinking that goes into every brief. They do not treat you like a project number — they treat you like a partner at their table.", name:'[Client Name]', role:'[Title], [Company]', initial:'C' },
 ]
 
+// ── REAL CONTACT INFO (from branding document) ──
 export const CONTACT = {
-  phones: ['+234 814 652 9335', '+234 805 223 4751'],
-  email:  'hello@rufadem.com',
-  whatsapp: '2348146529335',
-  website: 'rufadem.com',
+  phones:   ['+234 803 966 4228', '+1 847 454 4135'],
+  email:    'services@rufadem.com',
+  emailAlt: 'rufadem@yahoo.com',
+  whatsapp: '2348039664228',
+  website:  'rufadem.com',
+  address:  'Block 5, Suits 3, Ayegbaju International Market, Osogbo, Osun State, Nigeria.',
 }
 
 export const WORK_FILTERS = [
@@ -111,11 +161,17 @@ export const NAV_LINKS = [
   { label:'Contact',  path:'/contact' },
 ]
 
-export const PARTNERS = Array(12).fill(null).map((_,i) => ({ id:i+1, name:`Partner ${i+1}`, logo:null }))
+// ── REAL CLIENTS ──
+export const CLIENTS = [
+  { id:1, name:'CivicIntel',           url:'https://civicIntel.com',  logo:'/assets/logo-civicintel.png',  desc:'Where Civic Data Meets Democratic Integrity' },
+  { id:2, name:'GoldenGreys Community Services', url:'https://goldengreys.com', logo:'/assets/logo-goldengreys.png', desc:'Care you can trust. Support you deserve' },
+  // Add more clients below as the agency grows:
+  // { id:3, name:'Client Name', url:'https://client.com', logo:'/assets/logo-client.png', desc:'...' },
+]
 
 export const SOCIAL_LINKS = [
-  { name:'LinkedIn',  url:'https://linkedin.com/company/rufadem', color:'#0A66C2' },
-  { name:'Instagram', url:'https://instagram.com/rufadem', color:'#E1306C' },
-  { name:'Twitter',   url:'https://twitter.com/rufadem', color:'#1DA1F2' },
-  { name:'Facebook',  url:'https://facebook.com/rufadem', color:'#1877F2' },
+  { name:'LinkedIn',  url:'https://linkedin.com/company/rufadem-communications-limited', color:'#0A66C2' },
+  { name:'Instagram', url:'https://instagram.com/rufademcommunications', color:'#E1306C' },
+  { name:'Twitter',   url:'https://twitter.com/rufademcommunications', color:'#1DA1F2' },
+  { name:'Facebook',  url:'https://facebook.com/Rufadem-Communications-Limited', color:'#1877F2' },
 ]

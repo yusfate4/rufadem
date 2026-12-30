@@ -79,17 +79,17 @@ export default function About() {
           <StaggerContainer stagger={0.1} className="rfd-team-grid">
             {TEAM.map(m => (
               <StaggerItem key={m.id} variant="scale">
-                <motion.div style={{background:'#fff',overflow:'hidden'}}
+                <motion.div style={{background:'#fff',overflow:'hidden',display:'flex',flexDirection:'column'}}
                   whileHover={{y:-5,boxShadow:'0 16px 48px rgba(0,64,128,0.13)'}} transition={{duration:0.25}}>
                   <div style={{overflow:'hidden',position:'relative'}}>
                     <motion.img src={m.photo} alt={m.name} loading="lazy"
-                      style={{width:'100%',height:'clamp(200px,28vw,260px)',objectFit:'cover',objectPosition:'center top'}}
-                      whileHover={{scale:1.05}} transition={{duration:0.5}}/>
+                      className="rfd-team-card-img"
+                      />
                     <div style={{position:'absolute',bottom:0,left:0,right:0,background:'#004080',padding:'8px 16px'}}>
                       <div style={{fontSize:'0.58rem',fontWeight:700,letterSpacing:'2px',textTransform:'uppercase',color:'rgba(255,255,255,0.7)'}}>{m.role}</div>
                     </div>
                   </div>
-                  <div style={{padding:'16px 20px'}}>
+                  <div style={{padding:'14px 18px',flex:1}}>
                     <div style={{fontFamily:"'Barlow Condensed',sans-serif",fontSize:'1.2rem',fontWeight:700,color:'#0a0a0a',textTransform:'uppercase',letterSpacing:'0.5px',marginBottom:4}}>{m.name}</div>
                     <div style={{fontSize:'0.68rem',fontWeight:600,color:'#004080',letterSpacing:'1px',textTransform:'uppercase',marginBottom:10}}>{m.role}</div>
                     <p style={{fontSize:'0.78rem',color:'#606062',lineHeight:1.65}}>{m.bio}</p>

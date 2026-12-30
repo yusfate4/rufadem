@@ -106,7 +106,7 @@ input:focus,select:focus,textarea:focus { border-color:var(--navy); }
    ═══════════════════════════════════════════ */
 .rfd-services-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--gl); }
 .rfd-why-grid      { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--gl); }
-.rfd-team-grid     { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.rfd-team-grid     { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
 .rfd-values-grid   { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--gl); }
 .rfd-stats-grid    { display:grid; grid-template-columns:repeat(4,1fr); }
 .rfd-testi-grid    { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
@@ -248,4 +248,45 @@ input:focus,select:focus,textarea:focus { border-color:var(--navy); }
 
 @media (prefers-reduced-motion:reduce) {
   *,::before,::after { animation-duration:.01ms!important; transition-duration:.01ms!important; }
+}
+
+/* ── Clients grid — adapts to number of items ── */
+.rfd-partner-grid {
+  justify-content: center;
+}
+/* When we have few logos, they shouldn't stretch to fill 6 cols */
+.rfd-partner-grid > * {
+  min-width: clamp(120px, 18vw, 200px);
+}
+
+/* ── Team card consistency ── */
+.rfd-team-card-img {
+  width: 100%;
+  height: clamp(200px, 26vw, 270px);
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+  transition: transform .5s ease;
+}
+.rfd-team-card-img:hover { transform: scale(1.04); }
+
+/* ── Mobile improvements ── */
+@media (max-width: 640px) {
+  /* Partner grid - 1 col on small mobile */
+  .rfd-partner-grid { grid-template-columns: 1fr 1fr; }
+  /* Booking info panel compact on mobile */
+  .rfd-booking-sticky h2 { font-size: clamp(1.4rem, 6vw, 2rem); }
+  /* Stats grid - always 2 col */
+  .rfd-stats-grid { grid-template-columns: 1fr 1fr !important; }
+  /* Ticker font smaller */
+  .rfd-ticker-text { font-size: .82rem !important; }
+}
+
+/* ── Brand refinement: consistent border-radius (0 = sharp, brand standard) ── */
+/* Buttons already have 0 border-radius which matches the brand document */
+
+/* ── Print styles (basic) ── */
+@media print {
+  .rfd-mobile-bar, .rfd-float-desktop, .rfd-chat-toggle,
+  .rfd-cookie { display: none !important; }
 }

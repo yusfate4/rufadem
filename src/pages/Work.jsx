@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import ScrollReveal, { StaggerContainer, StaggerItem } from '../components/ui/ScrollReveal'
 import MagneticButton from '../components/ui/MagneticButton'
-import { PROJECTS, WORK_FILTERS, VIDEOS, PARTNERS, IMAGES } from '../data'
+import { PROJECTS, WORK_FILTERS, VIDEOS, CLIENTS, IMAGES } from '../data'
 
 /* ── Project detail modal ── */
 function Modal({ proj, onClose }) {
@@ -184,17 +184,32 @@ export default function Work() {
       {/* Partners */}
       <section style={{padding:'clamp(48px,6vw,72px) 0',background:'#f4f7fb'}}>
         <div className="container">
-          <ScrollReveal variant="up"><div style={{textAlign:'center',fontSize:'.6rem',fontWeight:700,letterSpacing:'3px',textTransform:'uppercase',color:'#b0b8c4',marginBottom:28}}>Brands That Trust RUFADEM</div></ScrollReveal>
-          <StaggerContainer stagger={.05} className="rfd-partner-grid">
-            {PARTNERS.map(p=>(
-              <StaggerItem key={p.id} variant="scale">
-                <motion.div style={{background:'#fff',padding:'clamp(16px,3vw,28px) clamp(12px,2vw,20px)',display:'flex',alignItems:'center',justifyContent:'center',minHeight:80}} whileHover={{background:'#e8f0f8'}}>
-                  <div style={{width:90,height:32,background:'#e0e6ed',display:'flex',alignItems:'center',justifyContent:'center',fontSize:'.56rem',fontWeight:700,color:'#b0b8c4',letterSpacing:'1px'}}>LOGO</div>
-                </motion.div>
+          <ScrollReveal variant="up"><div style={{textAlign:'center',fontSize:'.6rem',fontWeight:700,letterSpacing:'3px',textTransform:'uppercase',color:'#b0b8c4',marginBottom:28}}>Clients We've Served</div></ScrollReveal>
+    <StaggerContainer stagger={.05} className="rfd-partner-grid">
+            {CLIENTS.map(c=>(
+              <StaggerItem key={c.id} variant="scale">
+                <motion.a
+                  href={c.url !== '#' ? c.url : undefined}
+                  target={c.url !== '#' ? '_blank' : undefined}
+                  rel="noopener noreferrer"
+                  title={c.name}
+                  style={{background:'#fff',padding:'clamp(14px,2.5vw,28px) clamp(14px,2.5vw,28px)',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',minHeight:90,gap:8,textDecoration:'none'}}
+                  whileHover={{background:'#e8f0f8',y:-3,boxShadow:'0 8px 24px rgba(0,64,128,.08)'}}>
+                  {c.logo
+                    ? <img src={c.logo} alt={c.name} loading="lazy"
+                        style={{maxHeight:44,maxWidth:'120px',objectFit:'contain',filter:'grayscale(100%)',opacity:.55,transition:'filter .35s,opacity .35s'}}
+                        onMouseOver={e=>{e.currentTarget.style.filter='none';e.currentTarget.style.opacity='1'}}
+                        onMouseOut={e=>{e.currentTarget.style.filter='grayscale(100%)';e.currentTarget.style.opacity='.55'}}/>
+                    : <>
+                        <div style={{fontFamily:"'Barlow Condensed',sans-serif",fontSize:'clamp(.9rem,2vw,1.1rem)',fontWeight:800,color:'#b0b8c4',textTransform:'uppercase',letterSpacing:'1px',textAlign:'center'}}>{c.name}</div>
+                        <div style={{fontSize:'.58rem',color:'#d0d8e4',textAlign:'center',letterSpacing:'.5px'}}>Logo coming soon</div>
+                      </>
+                  }
+                </motion.a>
               </StaggerItem>
             ))}
           </StaggerContainer>
-          <p style={{textAlign:'center',fontSize:'.7rem',color:'#b0b8c4',fontStyle:'italic',marginTop:16}}>Replace placeholders with actual client/partner logos</p>
+          <p style={{textAlign:'center',fontSize:'.72rem',color:'#b0b8c4',fontStyle:'italic',marginTop:16}}>Add client logos to <code style={{background:'#f4f7fb',padding:'1px 6px'}}>src/data/index.js</code> → CLIENTS array</p>
         </div>
       </section>
 
