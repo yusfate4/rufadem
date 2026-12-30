@@ -1,15 +1,3 @@
-/**
- * RUFADEM — EmailJS Integration Hook
- * 
- * SETUP (one time):
- * 1. Go to https://emailjs.com → sign up free
- * 2. Add Email Service (Gmail recommended) → copy SERVICE_ID
- * 3. Create Email Template → copy TEMPLATE_ID
- * 4. Get your Public Key from Account → API Keys
- * 5. Run: npm install @emailjs/browser
- * 6. Fill in the three constants below
- */
-
 import { useState } from 'react'
 
 // ── YOUR EMAILJS CREDENTIALS ──────────────────────
